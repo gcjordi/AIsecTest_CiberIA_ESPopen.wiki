@@ -10,4 +10,6 @@ The **CiberIA framework**, through its *AIsecTest* methodology and the integrate
 
 This project stands as a practical response to the growing call for **interpretable, auditable, and secure artificial intelligence**.
 
+> *Note: AIsecTest can also be adapted to assess AI safety not only from a technical perspective, but also from ethical, behavioral, and contextual standpoints, depending on the evaluation objectives.*
+
 ---
